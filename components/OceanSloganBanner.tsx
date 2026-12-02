@@ -3,6 +3,7 @@
 import React from 'react';
 import Image from 'next/image';
 import { FishStreamlined, FishAngler, FishClown, OceanBubbles } from './FloatingFish';
+import OceanWaves from './OceanWaves';
 
 export default function OceanSloganBanner() {
   return (
@@ -56,6 +57,7 @@ export default function OceanSloganBanner() {
 
       </div>
 
+      <OceanWaves variant="dark" />
     </section>
   );
 }

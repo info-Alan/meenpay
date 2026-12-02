@@ -1,5 +1,6 @@
 import React from 'react';
 import Image from 'next/image';
+import Link from 'next/link';
 import { FishStreamlined, FishAngler } from './FloatingFish';
 
 export default function ConnectSection() {
@@ -62,9 +63,24 @@ export default function ConnectSection() {
                 <span>© 2026 MeenPay. All rights reserved.</span>
               </div>
 
-              {/* Minimal Tag */}
-              <div className="font-mono text-meen-300">
-                Digital Auction Network
+              {/* Legal Links & Minimal Tag */}
+              <div className="flex flex-wrap items-center gap-4 sm:gap-6">
+                <Link
+                  href="/privacy-policy"
+                  className="text-meen-300/90 hover:text-white transition-colors"
+                >
+                  Privacy Policy
+                </Link>
+                <Link
+                  href="/terms-and-conditions"
+                  className="text-meen-300/90 hover:text-white transition-colors"
+                >
+                  Terms &amp; Conditions
+                </Link>
+                <span className="hidden sm:inline text-meen-300/40">·</span>
+                <div className="font-mono text-meen-300">
+                  Digital Auction Network
+                </div>
               </div>
 
             </div>
